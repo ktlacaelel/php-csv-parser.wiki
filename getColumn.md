@@ -37,7 +37,7 @@
 
 1. *Argument* string $name the name of the column to fetch
 
- *Visibility* public
- *Returns* array filled with values of a column
- *Also see* getHeaders(), fillColumn(), appendColumn(), getCell(), getRows(),
+* *Visibility* public
+* *Returns* array filled with values of a column
+* *Also see* getHeaders(), fillColumn(), appendColumn(), getCell(), getRows(),
  getRow(), hasColumn()

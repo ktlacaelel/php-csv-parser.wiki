@@ -35,5 +35,5 @@
 1. *Argument* mixed $x the row to fetch
 1. *Argument* mixed $y the column to fetch
 
- *Visibility* public
- *Returns* void
+* *Visibility* public
+* *Returns* void

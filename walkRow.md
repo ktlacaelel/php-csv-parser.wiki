@@ -16,7 +16,7 @@
 1. *Argument* string         $callback the callback function to be executed
  per each cell in a row
 
- *Visibility* public
- *Returns* boolean
+* *Visibility* public
+* *Returns* boolean
   - false if callback does not exist
   - false if row does not exits

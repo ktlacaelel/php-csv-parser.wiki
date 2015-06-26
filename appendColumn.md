@@ -50,7 +50,7 @@
 1. *Argument* string $column an item returned by getHeaders()
 1. *Argument* mixed  $values same as fillColumn()
 
- *Visibility* public
- *Returns* boolean
- *Also see* getHeaders(), fillColumn(), fillCell(), createHeaders(),
+* *Visibility* public
+* *Returns* boolean
+* *Also see* getHeaders(), fillColumn(), fillCell(), createHeaders(),
  setHeaders()

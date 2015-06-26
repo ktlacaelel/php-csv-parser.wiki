@@ -76,5 +76,5 @@
   - (Array) will fill the while column with the values of array
     the array gets ignored if it does not match the length of rows
 
- *Visibility* public
- *Returns* void
+* *Visibility* public
+* *Returns* void

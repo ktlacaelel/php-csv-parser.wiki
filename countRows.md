@@ -21,5 +21,5 @@
    var_export($csv->countRows()); // returns 3
  ```
 
- *Visibility* public
- *Returns* integer
+* *Visibility* public
+* *Returns* integer

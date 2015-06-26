@@ -105,6 +105,6 @@
 1. *Argument* string $prefix string to use as prefix for each
  independent header
 
- *Visibility* public
- *Returns* boolean fails if data is not symmetric
- *Also see* isSymmetric(), getAsymmetricRows()
+* *Visibility* public
+* *Returns* boolean fails if data is not symmetric
+* *Also see* isSymmetric(), getAsymmetricRows()

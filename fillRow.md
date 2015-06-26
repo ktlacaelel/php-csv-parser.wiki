@@ -114,7 +114,7 @@
  if an array is given instead the values will be used to fill
  the row. Only when the currently loaded dataset is symmetric
 
- *Visibility* public
- *Returns* boolean
- *Also see* isSymmetric(), getAsymmetricRows(), symmetrize(), fillColumn(),
+* *Visibility* public
+* *Returns* boolean
+* *Also see* isSymmetric(), getAsymmetricRows(), symmetrize(), fillColumn(),
  fillCell(), appendRow()

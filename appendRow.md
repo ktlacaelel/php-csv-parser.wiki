@@ -116,5 +116,5 @@
 
 1. *Argument* array $values the values to be appended to the row
 
- *Visibility* public
- *Returns* boolean
+* *Visibility* public
+* *Returns* boolean

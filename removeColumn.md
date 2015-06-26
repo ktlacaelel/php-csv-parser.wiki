@@ -88,7 +88,7 @@
 
 1. *Argument* string $name same as the ones returned by getHeaders();
 
- *Visibility* public
- *Returns* boolean
- *Also see* hasColumn(), getHeaders(), createHeaders(), setHeaders(),
+* *Visibility* public
+* *Returns* boolean
+* *Also see* hasColumn(), getHeaders(), createHeaders(), setHeaders(),
  isSymmetric(), getAsymmetricRows()

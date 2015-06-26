@@ -30,7 +30,7 @@
 1. *Argument* integer $x the row to fetch
 1. *Argument* integer $y the column to fetch
 
- *Visibility* public
- *Returns* mixed|false the value of the cell or false if the cell does
+* *Visibility* public
+* *Returns* mixed|false the value of the cell or false if the cell does
  not exist
- *Also see* getHeaders(), hasCell(), getRow(), getRows(), getColumn()
+* *Also see* getHeaders(), hasCell(), getRow(), getRows(), getColumn()

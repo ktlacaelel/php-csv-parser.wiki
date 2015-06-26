@@ -73,6 +73,6 @@
 1. *Argument* mixed $number a numeric value that identifies the row
  you are trying to fetch.
 
- *Visibility* public
- *Returns* boolean
- *Also see* getRow(), getRows(), appendRow(), fillRow()
+* *Visibility* public
+* *Returns* boolean
+* *Also see* getRow(), getRows(), appendRow(), fillRow()

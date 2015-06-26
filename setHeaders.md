@@ -125,6 +125,6 @@
 
 1. *Argument* array $list a collection of names to use as headers,
 
- *Visibility* public
- *Returns* boolean fails if data is not symmetric
- *Also see* isSymmetric(), getAsymmetricRows(), getHeaders(), createHeaders()
+* *Visibility* public
+* *Returns* boolean fails if data is not symmetric
+* *Also see* isSymmetric(), getAsymmetricRows(), getHeaders(), createHeaders()

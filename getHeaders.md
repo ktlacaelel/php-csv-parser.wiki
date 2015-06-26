@@ -16,5 +16,5 @@
 
  ```
 
- *Visibility* public
- *Returns* array
+* *Visibility* public
+* *Returns* array

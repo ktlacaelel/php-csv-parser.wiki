@@ -13,6 +13,6 @@
 1. *Argument* string $callback the callback function to be called per
  each cell value
 
- *Visibility* public
- *Returns* boolean
- *Also see* getHeaders(), fillColumn(), appendColumn()
+* *Visibility* public
+* *Returns* boolean
+* *Also see* getHeaders(), fillColumn(), appendColumn()

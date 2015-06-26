@@ -69,6 +69,6 @@
 
 1. *Argument* integer $number the row number to fetch
 
- *Visibility* public
- *Returns* array the row identified by number, if $number does
+* *Visibility* public
+* *Returns* array the row identified by number, if $number does
  not exist an empty array is returned instead

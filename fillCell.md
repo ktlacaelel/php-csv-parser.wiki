@@ -58,6 +58,6 @@
 1. *Argument* integer $y     the column to fetch
 1. *Argument* mixed   $value the value to fill the cell with
 
- *Visibility* public
- *Returns* boolean
- *Also see* hasCell(), getRow(), getRows(), getColumn()
+* *Visibility* public
+* *Returns* boolean
+* *Also see* hasCell(), getRow(), getRows(), getColumn()

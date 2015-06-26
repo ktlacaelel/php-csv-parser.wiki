@@ -7,7 +7,7 @@
  Note: that changes and alterations made to rows, columns and
  values will also reflect on what this function retrives.
 
- *Visibility* public
- *Returns* array
- *Also see* connect(), getHeaders(), getRows(), isSymmetric(), getAsymmetricRows(),
+* *Visibility* public
+* *Returns* array
+* *Also see* connect(), getHeaders(), getRows(), isSymmetric(), getAsymmetricRows(),
  symmetrize()

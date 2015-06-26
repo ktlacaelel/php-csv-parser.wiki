@@ -88,7 +88,7 @@
 
 1. *Argument* mixed $number the key that identifies that row
 
- *Visibility* public
- *Returns* boolean
- *Also see* hasColumn(), getHeaders(), createHeaders(), setHeaders(),
+* *Visibility* public
+* *Returns* boolean
+* *Also see* hasColumn(), getHeaders(), createHeaders(), setHeaders(),
  isSymmetric(), getAsymmetricRows()

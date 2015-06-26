@@ -17,6 +17,6 @@
 
 1. *Argument* mixed $array containing settings to use
 
- *Visibility* public
- *Returns* boolean true if changes where applyed successfully
- *Also see* $settings
+* *Visibility* public
+* *Returns* boolean true if changes where applyed successfully
+* *Also see* $settings

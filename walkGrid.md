@@ -12,6 +12,6 @@
 1. *Argument* string $callback the callback function to be called per
  each cell in the dataset.
 
- *Visibility* public
- *Returns* void
- *Also see* walkColumn(), walkRow(), fillColumn(), fillRow(), fillCell()
+* *Visibility* public
+* *Returns* void
+* *Also see* walkColumn(), walkRow(), fillColumn(), fillRow(), fillCell()

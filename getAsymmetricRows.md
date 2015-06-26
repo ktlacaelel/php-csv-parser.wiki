@@ -36,7 +36,7 @@
 
  ```
 
- *Visibility* public
- *Returns* array filled with rows that do not match headers
- *Also see* getHeaders(), symmetrize(), isSymmetric(),
+* *Visibility* public
+* *Returns* array filled with rows that do not match headers
+* *Also see* getHeaders(), symmetrize(), isSymmetric(),
  getAsymmetricRows()

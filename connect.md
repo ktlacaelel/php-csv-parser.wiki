@@ -80,7 +80,7 @@
 1. *Argument* array $columns the columns to connect, if nothing
  is given all headers will be used to create a connection
 
- *Visibility* public
- *Returns* array If the data is not symmetric an empty array
+* *Visibility* public
+* *Returns* array If the data is not symmetric an empty array
  will be returned instead
- *Also see* isSymmetric(), getAsymmetricRows(), symmetrize(), getHeaders()
+* *Also see* isSymmetric(), getAsymmetricRows(), symmetrize(), getHeaders()

@@ -32,6 +32,6 @@
 
 1. *Argument* string $string an item returned by getHeaders()
 
- *Visibility* public
- *Returns* boolean
- *Also see* getHeaders()
+* *Visibility* public
+* *Returns* boolean
+* *Also see* getHeaders()

@@ -101,5 +101,5 @@
 
 1. *Argument* array $range a list of rows to retrive
 
- *Visibility* public
- *Returns* array
+* *Visibility* public
+* *Returns* array

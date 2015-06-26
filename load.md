@@ -37,6 +37,6 @@
 
 1. *Argument* string $filename the csv filename to load
 
- *Visibility* public
- *Returns* boolean true if file was loaded successfully
- *Also see* isSymmetric(), getAsymmetricRows(), symmetrize()
+* *Visibility* public
+* *Returns* boolean true if file was loaded successfully
+* *Also see* isSymmetric(), getAsymmetricRows(), symmetrize()
