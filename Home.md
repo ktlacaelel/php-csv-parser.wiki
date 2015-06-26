@@ -1,7 +1,7 @@
 
 Simple data access object for csv files in php5.
 
-    by Kazuyoshi Tlacaelel. 
+* by Kazuyoshi Tlacaelel. 
 
 Some features
 Cells
