@@ -3,7 +3,9 @@ Simple data access object for csv files in php5.
 
 * by Kazuyoshi Tlacaelel. 
 
-Some features
+Some features:
+
+
 Cells
 
 1. [[fillCell]] _cell value filler_
