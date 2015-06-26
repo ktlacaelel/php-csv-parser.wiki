@@ -5,21 +5,20 @@ Simple data access object for csv files in php5.
 
 Some features:
 
-
-Cells
+##### Cells
 
 1. [[fillCell]] _cell value filler_
 1. [[getCell]] _cell fetcher_
 1. [[hasCell]] _checks if a coordinate is valid_
 
-Headers
+##### Headers
 
 1. [[countHeaders]] _header counter_
 1. [[createHeaders]] _header creator_
 1. [[getHeaders]] _header fetcher_
 1. [[setHeaders]] _header injector_
 
-Columns
+##### Columns
 
 1. [[appendColumn]] _column appender_
 1. [[fillColumn]] _collumn data injector_
@@ -28,7 +27,7 @@ Columns
 1. [[removeColumn]] _column remover_
 1. [[walkColumn]] _column walker_
 
-Must see
+##### Must see
 
 1. [construct] data load initialize
 1. [[connect]] _header and row relationship builder_
@@ -39,7 +38,7 @@ Must see
 1. [[symmetrize]] _all rows length equalizer_
 1. [[walkGrid]] _grid walker_
 
-Rows
+##### Rows
 
 1. [[appendRow]] _row appender_
 1. [[countRows]] _row counter_
@@ -51,7 +50,7 @@ Rows
 1. [[removeRow]] _row remover_
 1. [[walkRow]] _row walker_
 
-##### Future work.
+##### Future work
 
 1. columns (gets a range of columns)
 1. export (gets altered data as a csv string)
