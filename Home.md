@@ -6,9 +6,9 @@ Simple data access object for csv files in php5.
 Some features
 Cells
 
-1. fillCell cell value filler
-1. getCell cell fetcher
-1. hasCell checks if a coordinate is valid 
+1. [[fillCell]] _cell value filler_
+1. [[getCell]] _cell fetcher_
+1. [[hasCell]] _checks if a coordinate is valid _
 
 Headers
 
