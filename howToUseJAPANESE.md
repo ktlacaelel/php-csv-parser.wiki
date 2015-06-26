@@ -2,9 +2,11 @@
 
 my_file.csv
 
+```csv
 name, age
 john, 13
 takaka, 8
+```
 
 php script
 
