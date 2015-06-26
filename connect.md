@@ -19,10 +19,10 @@
 
  ```php
 
-  $csv = new File_CSV_Get;
-  $csv->uses('my_cool.csv');
+  $csv = new File_CSV_DataSource;
+  $csv->load('my_cool.csv');
 
-  if (!$csv->symmetric()) {
+  if (!$csv->isSymmetric()) {
       die('file has headers and rows with different lengths
       cannot connect');
   }
@@ -83,4 +83,4 @@
  *Visibility* public
  *Returns* array If the data is not symmetric an empty array
  will be returned instead
- *Also see* symmetric(), asymmetry(), symmetrize(), headers()
+ *Also see* isSymmetric(), getAsymmetricRows(), symmetrize(), getHeaders()

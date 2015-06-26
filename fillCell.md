@@ -17,22 +17,22 @@
 
  ```php
 
-   $csv = new File_CSV_Get;
+   $csv = new File_CSV_DataSource;
 
    // load the csv file
-   $csv->uses('my_cool.csv');
+   $csv->load('my_cool.csv');
 
    // find out if the given coordinate is valid
-   if($csv->coordinateable(1, 1)) {
+   if($csv->hasCell(1, 1)) {
 
        // if so grab that cell and dump it
-       var_export($csv->cell(1, 1));       // '8'
+       var_export($csv->getCell(1, 1));       // '8'
 
        // replace the value of that cell
        $csv->fillCell(1, 1, 'new value');  // true
 
        // output the new value of the cell
-       var_export($csv->cell(1, 1));       // 'new value'
+       var_export($csv->getCell(1, 1));       // 'new value'
 
    }
  ```
@@ -41,7 +41,7 @@
 
  ```php
    // show the whole row
-   var_export($csv->row(1));
+   var_export($csv->getRow(1));
  ```
 
  standard output
@@ -60,4 +60,4 @@
 
  *Visibility* public
  *Returns* boolean
- *Also see* coordinateable(), row(), rows(), column()
+ *Also see* hasCell(), getRow(), getRows(), getColumn()

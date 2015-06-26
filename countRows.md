@@ -16,8 +16,8 @@
  php implementation
 
  ```php
-   $csv = new File_CSV_Get;
-   $csv->uses('my_cool.csv');
+   $csv = new File_CSV_DataSource;
+   $csv->load('my_cool.csv');
    var_export($csv->countRows()); // returns 3
  ```
 

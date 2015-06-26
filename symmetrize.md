@@ -8,4 +8,5 @@
 1. *Argument* mixed $value the value to fill the unexistent cells
 
  *Visibility* public
- *Returns* void
+ *Returns* array
+ *Also see* isSymmetric(), getAsymmetricRows(), symmetrize()

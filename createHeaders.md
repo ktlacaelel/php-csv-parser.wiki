@@ -25,8 +25,8 @@
  checks if the csv file was loaded
 
  ```php
-   $csv = new File_CSV_Get;
-   if (!$csv->uses('my_cool.csv')) {
+   $csv = new File_CSV_DataSource;
+   if (!$csv->load('my_cool.csv')) {
       die('can not load csv file');
    }
  ```
@@ -34,7 +34,7 @@
  dump current headers
 
  ```php
-   var_export($csv->headers());
+   var_export($csv->getHeaders());
  ```
 
  standard output
@@ -57,7 +57,7 @@
  dump current headers
 
  ```php
-   var_export($csv->headers());
+   var_export($csv->getHeaders());
  ```
 
  standard output
@@ -76,7 +76,7 @@
    var_export($csv->connect());
  ```
 
- standard output
+ output
 
  ```php
 
@@ -102,9 +102,9 @@
   )
  ```
 
-1. *Argument* string $prefix check your database engine for valid
- column naming conventions.
+1. *Argument* string $prefix string to use as prefix for each
+ independent header
 
  *Visibility* public
  *Returns* boolean fails if data is not symmetric
- *Also see* symmetric(), asymmetry()
+ *Also see* isSymmetric(), getAsymmetricRows()

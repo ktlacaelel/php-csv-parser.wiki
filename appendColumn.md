@@ -47,10 +47,10 @@
 
  ```
 
-1. *Argument* string $column an item returned by headers()
+1. *Argument* string $column an item returned by getHeaders()
 1. *Argument* mixed  $values same as fillColumn()
 
  *Visibility* public
  *Returns* boolean
- *Also see* headers(), fillColumn(), fillCell(), createHeaders(),
- injectHeaders()
+ *Also see* getHeaders(), fillColumn(), fillCell(), createHeaders(),
+ setHeaders()
