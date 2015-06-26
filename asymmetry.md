@@ -1,0 +1,41 @@
+## Method:asymmetry
+
+###  asymmetric data fetcher
+
+ finds the rows that do not match the headers length
+
+ lets assume that we add one more row to our csv file.
+ that has only two values. Something like
+
+ ```php
+   name,age,skill
+   john,13,knows magic
+   tanaka,8,makes sushi
+   jose,5,dances salsa
+   niki,6
+ ```
+
+ Then in our php code
+
+ ```php
+   $csv->uses('my_cool.csv');
+   var_export($csv->asymmetry());
+ ```
+
+ The result
+
+ ```php
+
+   array (
+     0 =>
+     array (
+       0 => 'niki',
+       1 => '6',
+     ),
+   )
+
+ ```
+
+ *Visibility* public
+ *Returns* array filled with rows that do not match headers
+ *Also see* headers(), symmetrize(), symmetric()

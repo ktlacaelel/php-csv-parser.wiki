@@ -1,0 +1,63 @@
+## Method:fillCell
+
+###  cell value filler
+
+ replaces the value of a specific cell
+
+ sample of a csv file "my_cool.csv"
+
+ ```php
+   name,age,skill
+   john,13,knows magic
+   tanaka,8,makes sushi
+   jose,5,dances salsa
+ ```
+
+ php implementation
+
+ ```php
+
+   $csv = new File_CSV_Get;
+
+   // load the csv file
+   $csv->uses('my_cool.csv');
+
+   // find out if the given coordinate is valid
+   if($csv->coordinateable(1, 1)) {
+
+       // if so grab that cell and dump it
+       var_export($csv->cell(1, 1));       // '8'
+
+       // replace the value of that cell
+       $csv->fillCell(1, 1, 'new value');  // true
+
+       // output the new value of the cell
+       var_export($csv->cell(1, 1));       // 'new value'
+
+   }
+ ```
+
+ now lets try to grab the whole row
+
+ ```php
+   // show the whole row
+   var_export($csv->row(1));
+ ```
+
+ standard output
+
+ ```php
+   array (
+     0 => 'tanaka',
+     1 => 'new value',
+     2 => 'makes sushi',
+   )
+ ```
+
+1. *Argument* integer $x     the row to fetch
+1. *Argument* integer $y     the column to fetch
+1. *Argument* mixed   $value the value to fill the cell with
+
+ *Visibility* public
+ *Returns* boolean
+ *Also see* coordinateable(), row(), rows(), column()

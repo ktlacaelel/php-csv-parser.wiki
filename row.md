@@ -1,0 +1,14 @@
+## Method:row
+
+###  row fetcher
+
+ Note: first row is zero
+
+1. *Argument* integer $number the row number to fetch
+
+ *Visibility* public
+ *Returns* array the row identified by number, if $number does
+ not exist an empty array is returned instead
+ ```php
+   $array = $csv->row(3); # array('val1', 'val2', 'val3')
+ ```
