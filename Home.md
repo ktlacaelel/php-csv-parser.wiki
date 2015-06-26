@@ -17,7 +17,7 @@ Headers
 1. [[countHeaders]] _header counter_
 1. [[createHeaders]] _header creator_
 1. [[getHeaders]] _header fetcher_
-1. [[setHeaders]] _header injector _
+1. [[setHeaders]] _header injector_
 
 Columns
 
