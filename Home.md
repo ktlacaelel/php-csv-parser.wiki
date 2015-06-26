@@ -48,3 +48,62 @@ Rows
 1. [[hasRow]] _row existance checker_
 1. [[removeRow]] _row remover_
 1. [[walkRow]] _row walker _
+
+Future work.
+
+1. columns (gets a range of columns)
+1. export (gets altered data as a csv string)
+1. url parsing
+1. grepColumn scans a column using a callback function
+1. grepRow scans a column using a callback function
+1. grepGrid scans the whole dataset using a callback function 
+
+Using the package
+
+ csv file
+
+```csv
+name,age,skill
+john,13,knows magic
+tanaka,8,makes sushi
+jose,5,dances salsa
+```
+
+php file
+
+```php
+<?php
+
+require_once 'File/CSV/DataSource.php';
+
+$csv = new File_CSV_DataSource;
+$csv->load('my_cool.csv');
+var_export($csv->connect());
+
+?>
+```
+
+output
+
+```php
+array (
+  0 =>
+  array (
+    'name' => 'john',
+    'age' => '13',
+    'skill' => 'knows magic',
+  ),
+  1 =>
+  array (
+    'name' => 'tanaka',
+    'age' => '8',
+    'skill' => 'makes sushi',
+  ),
+  2 =>
+  array (
+    'name' => 'jose',
+    'age' => '5',
+    'skill' => 'dances salsa',
+  ),
+)
+```
