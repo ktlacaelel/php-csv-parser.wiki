@@ -49,7 +49,7 @@ Rows
 1. [[getRows]] _multiple row fetcher_
 1. [[hasRow]] _row existance checker_
 1. [[removeRow]] _row remover_
-1. [[walkRow]] _row walker _
+1. [[walkRow]] _row walker_
 
 ##### Future work.
 
