@@ -49,7 +49,7 @@ Rows
 1. [[removeRow]] _row remover_
 1. [[walkRow]] _row walker _
 
-###### Future work.
+##### Future work.
 
 1. columns (gets a range of columns)
 1. export (gets altered data as a csv string)
@@ -58,7 +58,7 @@ Rows
 1. grepRow scans a column using a callback function
 1. grepGrid scans the whole dataset using a callback function 
 
-###### Using the package
+##### Using the package
 
  csv file
 
