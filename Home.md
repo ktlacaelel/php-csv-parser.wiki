@@ -8,43 +8,43 @@ Cells
 
 1. [[fillCell]] _cell value filler_
 1. [[getCell]] _cell fetcher_
-1. [[hasCell]] _checks if a coordinate is valid _
+1. [[hasCell]] _checks if a coordinate is valid_
 
 Headers
 
-1. countHeaders header counter
-1. createHeaders header creator
-1. getHeaders header fetcher
-1. setHeaders header injector 
+1. [[countHeaders]] _header counter_
+1. [[createHeaders]] _header creator_
+1. [[getHeaders]] _header fetcher_
+1. [[setHeaders]] _header injector _
 
 Columns
 
-1. appendColumn column appender
-1. fillColumn collumn data injector
-1. getColumn column fetcher
-1. hasColumn column existance checker
-1. removeColumn column remover
-1. walkColumn column walker 
+1. [[appendColumn]] _column appender_
+1. [[fillColumn]] _collumn data injector_
+1. [[getColumn]] _column fetcher_
+1. [[hasColumn]] _column existance checker_
+1. [[removeColumn]] _column remover_
+1. [[walkColumn]] _column walker_
 
 Must see
 
 1. [construct] data load initialize
-1. connect header and row relationship builder
-1. getRawArray raw data as array
-1. isSymmetric data length/symmetry checker
-1. load csv file loader
-1. settings settings alterator
-1. symmetrize all rows length equalizer
-1. walkGrid grid walker 
+1. [[connect]] _header and row relationship builder_
+1. [[getRawArray]] _raw data as array_
+1. [[isSymmetric]] _data length/symmetry checker_
+1. [[load]] _csv file loader_
+1. [[settings]] _settings alterator_
+1. [[symmetrize]] _all rows length equalizer_
+1. [[walkGrid]] _grid walker_
 
 Rows
 
-1. appendRow row appender
-1. countRows row counter
-1. fillRow fillRow
-1. getAsymmetricRows asymmetric data fetcher
-1. getRow row fetcher
-1. getRows multiple row fetcher
-1. hasRow row existance checker
-1. removeRow row remover
-1. walkRow row walker 
+1. [[appendRow]] _row appender_
+1. [[countRows]] _row counter_
+1. [[fillRow]] _fillRow_
+1. [[getAsymmetricRows]] _asymmetric data fetcher_
+1. [[getRow]] _row fetcher_
+1. [[getRows]] _multiple row fetcher_
+1. [[hasRow]] _row existance checker_
+1. [[removeRow]] _row remover_
+1. [[walkRow]] _row walker _
