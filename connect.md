@@ -1,6 +1,6 @@
-## Method:connect
+#### Method:connect
 
-###  header and row relationship builder
+#####  header and row relationship builder
 
  Attempts to create a relationship for every single cell that
  was captured and its corresponding header. The sample below shows

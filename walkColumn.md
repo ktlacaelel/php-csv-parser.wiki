@@ -1,6 +1,6 @@
-## Method:walkColumn
+#### Method:walkColumn
 
-###  column walker
+#####  column walker
 
  goes through the whole column and executes a callback for each
  one of the cells in it.

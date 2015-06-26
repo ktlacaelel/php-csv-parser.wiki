@@ -1,6 +1,6 @@
-## Method:appendColumn
+#### Method:appendColumn
 
-###  column appender
+#####  column appender
 
  Appends a column and each or all values in it can be
  dinamically filled. Only when the $values argument is given.

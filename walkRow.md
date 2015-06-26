@@ -1,6 +1,6 @@
-## Method:walkRow
+#### Method:walkRow
 
-###  row walker
+#####  row walker
 
  goes through one full row of data and executes a callback
  function per each cell in that row.

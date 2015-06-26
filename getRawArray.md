@@ -1,6 +1,6 @@
-## Method:getRawArray
+#### Method:getRawArray
 
-###  raw data as array
+#####  raw data as array
 
  Gets the data that was retrived from the csv file as an array
 

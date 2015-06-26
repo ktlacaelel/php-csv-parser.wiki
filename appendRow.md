@@ -1,6 +1,6 @@
-## Method:appendRow
+#### Method:appendRow
 
-###  row appender
+#####  row appender
 
  Aggregates one more row to the currently loaded dataset
 

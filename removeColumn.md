@@ -1,6 +1,6 @@
-## Method:removeColumn
+#### Method:removeColumn
 
-###  column remover
+#####  column remover
 
  Completly removes a whole column identified by $name
  Note: that this function will only work if data is symmetric.

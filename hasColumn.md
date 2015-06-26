@@ -1,6 +1,6 @@
-## Method:hasColumn
+#### Method:hasColumn
 
-###  column existance checker
+#####  column existance checker
 
  checks if a column exists, columns are identified by their
  header name.

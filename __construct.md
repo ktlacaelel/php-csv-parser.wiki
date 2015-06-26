@@ -1,6 +1,6 @@
-## Method:__construct
+#### Method:__construct
 
-###  data load initialize
+#####  data load initialize
 
 1. *Argument* mixed $filename please look at the load() method
 

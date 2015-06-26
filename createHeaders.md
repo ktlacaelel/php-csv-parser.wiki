@@ -1,6 +1,6 @@
-## Method:createHeaders
+#### Method:createHeaders
 
-###  header creator
+#####  header creator
 
  uses prefix and creates a header for each column suffixed by a
  numeric value

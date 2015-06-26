@@ -1,6 +1,6 @@
-## Method:walkGrid
+#### Method:walkGrid
 
-###  grid walker
+#####  grid walker
 
  travels through the whole dataset executing a callback per each
  cell

@@ -1,6 +1,6 @@
-## Method:getRows
+#### Method:getRows
 
-###  multiple row fetcher
+#####  multiple row fetcher
 
  Extracts a rows in the following fashion
    - all rows if no $range argument is given

@@ -1,6 +1,6 @@
-## Method:getHeaders
+#### Method:getHeaders
 
-###  header fetcher
+#####  header fetcher
 
  gets csv headers into an array
 

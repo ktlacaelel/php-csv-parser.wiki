@@ -1,6 +1,6 @@
-## Method:getColumn
+#### Method:getColumn
 
-###  column fetcher
+#####  column fetcher
 
  gets all the data for a specific column identified by $name
 

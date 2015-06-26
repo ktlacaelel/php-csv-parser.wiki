@@ -1,6 +1,6 @@
-## Method:settings
+#### Method:settings
 
-###  settings alterator
+#####  settings alterator
 
  lets you define different settings for scanning
 

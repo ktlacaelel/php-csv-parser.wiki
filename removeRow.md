@@ -1,6 +1,6 @@
-## Method:removeRow
+#### Method:removeRow
 
-###  row remover
+#####  row remover
 
  removes one row from the current data set.
 

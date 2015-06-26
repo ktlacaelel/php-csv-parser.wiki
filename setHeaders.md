@@ -1,6 +1,6 @@
-## Method:setHeaders
+#### Method:setHeaders
 
-###  header injector
+#####  header injector
 
  uses a $list of values which wil be used to replace current
  headers.

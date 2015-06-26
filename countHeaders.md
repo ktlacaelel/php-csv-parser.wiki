@@ -1,6 +1,6 @@
-## Method:countHeaders
+#### Method:countHeaders
 
-###  header counter
+#####  header counter
 
  retrives the total number of loaded headers
 

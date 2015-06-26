@@ -1,6 +1,6 @@
-## Method:hasRow
+#### Method:hasRow
 
-###  row existance checker
+#####  row existance checker
 
  Scans currently loaded dataset and
  checks if a given row identified by $number exists

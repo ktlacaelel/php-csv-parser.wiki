@@ -1,6 +1,6 @@
-## Method:countRows
+#### Method:countRows
 
-###  row counter
+#####  row counter
 
  This function will exclude the headers
 

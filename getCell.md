@@ -1,6 +1,6 @@
-## Method:getCell
+#### Method:getCell
 
-###  cell fetcher
+#####  cell fetcher
 
  gets the value of a specific cell by given coordinates
 

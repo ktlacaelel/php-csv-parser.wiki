@@ -1,6 +1,6 @@
-## Method:isSymmetric
+#### Method:isSymmetric
 
-###  data length/symmetry checker
+#####  data length/symmetry checker
 
  tells if the headers and all of the contents length match.
  Note: there is a lot of methods that won't work if data is not

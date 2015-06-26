@@ -1,6 +1,6 @@
-## Method:hasCell
+#### Method:hasCell
 
-###  checks if a coordinate is valid
+#####  checks if a coordinate is valid
 
  sample of a csv file "my_cool.csv"
 
